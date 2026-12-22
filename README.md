@@ -1,5 +1,5 @@
 # TabExplorer
-A fast, lightweight and portable (simply extract the 7z archive and run the executable) file explorer replacement built on top of the native Windows Explorer to keep full compatibility while adding convenient features such as tabs, path breadcrumbs, selectable native dark mode, notes, themes, background pictures and colors, favorites and dual-pane browsing... All settings are stored in a folder of your choice, keeping your workspace up to date so that even after sudden crashes or reboots you can continue exactly where you left off or backup it.<br><br>
+A fast, lightweight and portable (simply extract the 7z archive and run the executable) file explorer replacement built on top of the native Windows Explorer to keep full compatibility while adding convenient features such as tabs (classical and vertical too), path breadcrumbs, selectable native dark mode, notes, themes, background pictures and colors, favorites and dual-pane browsing... All settings are stored in a folder of your choice, keeping your workspace up to date so that even after sudden crashes or reboots you can continue exactly where you left off or backup it.<br><br>
 👉 Download the latest version from here: 💾[releases](https://github.com/incom2/TabExplorer/releases)<br>
 👉 See the list of latest changes here: 📘[Changelog](docs/changelog.md)<br>
 👉 Included languages (you can create yours!): 友 English, 友 Spanish, 友 Catalan, 友 Traditional Chinese.<br>
@@ -9,6 +9,7 @@ A fast, lightweight and portable (simply extract the 7z archive and run the exec
 😷 In some cases, Microsoft Defender may flag TabExplorer as a threat. It is not, but as a file explorer it necessarily interacts with the file system and Windows Explorer components. To prevent false positives, a sample was submitted to Microsoft for review on April 28, 2026 (submission ID `1e9a531d-5aa4-472d-b803-26e3940de350`).
 
 ![](docs/pics/001_black.png)
+![](docs/pics/002_black.png)
 
 ### **Benefits**
 ✔ Uses the real Windows Explorer so everything will work as Microsoft intended.<br>
@@ -41,6 +42,8 @@ A fast, lightweight and portable (simply extract the 7z archive and run the exec
 ✔ Do a Windows file search or start an advanced one.<br>
 
 ![](docs/pics/001_white.png)
+![](docs/pics/002_white.png)
+
 ### **Requirements**
 ✔ Microsoft Windows 10 or later.<br>
 ✔ Microsoft .NET Framework 4.8 (included with Windows).
